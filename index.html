@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mission Control</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <header>
+      <h1>Mission Control</h1>
+      <div id="missionHeader"></div>
+    </header>
+
+    <section class="progress-card">
+      <div class="progress-meta">
+        <span>Mission Progress</span>
+        <span id="progressText">0 / 30 complete</span>
+      </div>
+
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+
+      <div class="status-summary">
+        <span id="plannedCount">Planned: 0</span>
+        <span id="revisedCount">Revised: 0</span>
+        <span id="completeCount">Complete: 0</span>
+        <span id="missedCount">Missed: 0</span>
+      </div>
+    </section>
+
+    <section class="setup" id="setup">
+      <input id="missionName" placeholder="Mission (e.g. Close One Deal)">
+      <button onclick="createMission()">Start Mission</button>
+    </section>
+
+    <section id="todayCard" class="card"></section>
+
+    <section id="timeline" class="timeline"></section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

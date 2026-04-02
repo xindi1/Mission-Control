@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #eef1f7;
+  color: #111;
+}
+
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+header {
+  margin-bottom: 18px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 2.1rem;
+  line-height: 1.1;
+}
+
+#missionHeader {
+  font-size: 1rem;
+}
+
+#missionHeader strong {
+  display: block;
+  font-size: 1.05rem;
+  margin-bottom: 2px;
+}
+
+#missionHeader span {
+  font-size: 14px;
+  color: #666;
+}
+
+.progress-card {
+  margin: 16px 0;
+}
+
+.progress-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #cfd7ff;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #3b5cff;
+  transition: width 0.3s ease;
+}
+
+.status-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.status-summary span {
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #eef1f7;
+}
+
+#plannedCount {
+  background: #dbe7ff;
+}
+
+#revisedCount {
+  background: #fff3cd;
+}
+
+#completeCount {
+  background: #d4edda;
+}
+
+#missedCount {
+  background: #f8d7da;
+}
+
+.setup {
+  margin-bottom: 14px;
+}
+
+.setup input {
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #c9ced6;
+  font-size: 14px;
+  background: #fff;
+}
+
+button {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  border-radius: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  background: #e7e7e7;
+}
+
+.card {
+  background: #f8f8f8;
+  padding: 16px;
+  overflow: hidden;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #d8d8d8;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+#todayCard h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+}
+
+#todayCard input,
+#todayCard textarea {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid #c9ced6;
+  font-size: 14px;
+  background: #fff;
+}
+
+#todayCard textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+
+#todayCard .status-actions {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#todayCard .status-actions button {
+  margin-top: 0;
+}
+
+#todayCard .status-actions button:nth-of-type(1) {
+  background: #dbe7ff;
+}
+
+#todayCard .status-actions button:nth-of-type(2) {
+  background: #d4edda;
+}
+
+#todayCard .status-actions button:nth-of-type(3) {
+  background: #fff3cd;
+}
+
+#todayCard .status-actions button:nth-of-type(4) {
+  background: #f8d7da;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.day {
+  padding: 12px;
+  border-radius: 20px;
+  background: #f8f8f8;
+  border: 1px solid #d1d1d1;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+}
+
+.day.active {
+  border: 2px solid #3b5cff;
+}
+
+.day.planned {
+  background: #dbe7ff;
+}
+
+.day.complete {
+  background: #d4edda;
+}
+
+.day.revised {
+  background: #fff3cd;
+}
+
+.day.missed {
+  background: #f8d7da;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 12px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .timeline {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .progress-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
